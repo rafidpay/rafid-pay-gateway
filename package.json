@@ -1,0 +1,1 @@
+{"engines":{"node":">=18"},"name":"rafid-pay-gateway","private":true,"scripts":{"start":"node server.js"},"type":"module"}

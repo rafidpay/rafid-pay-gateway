@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: rafid-pay
+    runtime: node
+    plan: free
+    buildCommand: ""
+    startCommand: node server.js
+    healthCheckPath: /__gateway_health
+    envVars:
+      - key: ORIGIN
+        value: https://rafid-pay.rafidpay.workers.dev
